@@ -1,0 +1,69 @@
+C is a general purpose programming language created by Dennis Ritchie at Bell Labs in 1972.
+used for - operating systems, programs inside the devices, software that needs to be fast, game engines and core libraries that other programming languages rely on.
+
+example, 
+
+#include <stdio.h>
+int main(){
+    char name[] = "John";
+    printf("Hello %s", name);
+    return 0;
+}
+
+here, '#include <stdio.h>' is a preprocessor directive, it includes the standard input/output library in the program.
+the library provides function such as, 
+prints() is used to display output and scanf() is used to take the input from the user
+without including stdio.h functions such as printf() may not be properly declared.
+
+int main(), main() is the starting point of a C program, when the program runs, execution begins from the main() function.
+
+int means that the main() function returns an integer value.
+
+{} curly braces define the body or block of a function, all statements inside main() are written between { and }
+
+char name[] = "John";, char is data type used to store characters., name[] declares an array named 'name', "John" contains multiple characters, it is stored as character array(string)
+the array will srote, J o h n \0
+here, \0 is called the null character, an dit marks the end of a string in C
+
+printf("Hello %s", name);, printf() is a function used to display output on the screen, "Hello %s" is the next to be printed, %s is a format specifier used for a string, it tells printf() to replace %s with the value stored in name.
+the output will be, Hello John
+
+return 0;, ends the main() function and returns the value 0 to the operating systems
+
+';' semicolon, marks the end of a statement in C 
+
+========================================================================================================================================================================================================
+C Programming development setup
+
+Install MinGW-w64
+A compiler is required to convert C source code (.c) into an executable program.
+For Windows, we use MinGW-w64, which provides the GCC compiler.
+After installing MinGW-w64, make sure the folder containing gcc.exe is added to the Windows PATH environment variable.
+For example, the compiler's bin folder may look like:
+C:\...\mingw64\bin
+The exact location depends on where MinGW-w64 was installed.
+Verify GCC installation
+Open Command Prompt or the VS Code terminal and run:
+gcc --version
+If GCC is installed and configured correctly, the terminal should display the installed GCC version.
+Example:
+gcc.exe (Rev3, Built by MSYS2 project) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+The exact version may be different depending on when you install it.
+
+=========================================================================================================================================================================================================
+Install the C/C++ Extension in VS Code
+Open VS Code and go to:
+Extensions → Search for C/C++
+Install:
+C/C++ — Microsoft
+This extension provides important C/C++ development features such as:
+Syntax highlighting
+Code completion
+Error detection
+Debugging support
+IntelliSense
+Code navigation
+Note: The VS Code extension is not the compiler. GCC/MinGW-w64 is still required to compile C programs.
+
+==========================================================================================================================================================================================================
