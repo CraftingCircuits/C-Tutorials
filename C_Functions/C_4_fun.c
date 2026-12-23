@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdlib.h>
 
 //math function - use math.h header file for ath function in c language
 #include <math.h>
@@ -44,7 +45,7 @@ int main()
     //logarithmic functions - log(), log10()
     printf("\n");
     double num3 = 100.0;
-    double naturallogValue = log(num3);
+    double naturalLogValue = log(num3);
     double log10Value = log10(num3);
     printf("Natural logarithm of %.2f is %.2f\n", num3, naturalLogValue);
     printf("Base-10 logarithm of %.2f is %.2f\n", num3, log10Value);
