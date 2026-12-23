@@ -4,3 +4,6 @@
 *.out
 build_Debug/
 .dist/
+// git add .
+// git commit -m "Day 2 - Loops and patterns"
+// git push
